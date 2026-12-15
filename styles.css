@@ -23,9 +23,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand-mark { width: 43px; height: 39px; display: grid; place-content: center; border: 2px solid var(--red); font: 800 17px/1 var(--font-display); letter-spacing: -1px; transform: skew(-8deg); }
 .brand-mark span { color: var(--red); }
-.brand-name { font: 700 14px/1.05 var(--font-display); letter-spacing: 1px; }
+.brand-name { font: 900 14px/1.05 "Cairo", sans-serif; letter-spacing: .05em; }
 .brand-name b { color: var(--red); }
-.brand-name small { display: block; margin-top: 5px; font: 400 10px/1 var(--font-body); letter-spacing: .3px; color: #b7b7b7; }
+.brand-name small { display: block; margin-top: 5px; font: 700 10px/1 "Cairo", sans-serif; letter-spacing: 0; color: #b7b7b7; }
 .primary-nav { display: flex; align-items: center; gap: 30px; font-size: 12px; font-weight: 600; color: #d3d3d3; }
 .primary-nav a:not(.nav-cta):hover, .text-link:hover { color: #fff; }
 .nav-cta { padding: 12px 16px; border: 1px solid #ffffff45; color: #fff; }
