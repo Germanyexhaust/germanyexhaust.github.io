@@ -90,7 +90,7 @@ const playIcon = hearButton.querySelector('.play-icon');
 const audioToggle = document.querySelector('.hero-audio-toggle');
 let heroPlayer;
 let playerReady = false;
-let videoMuted = true;
+let videoMuted = false;
 
 function updateAudioControls() {
   const label = videoMuted ? 'Hear the difference' : 'Mute';
