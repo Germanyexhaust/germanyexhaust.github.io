@@ -36,14 +36,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero::before { content: ""; position: absolute; inset: 0; opacity: .21; background: repeating-linear-gradient(130deg, transparent 0 84px, #ffffff10 85px, transparent 86px 160px); mask-image: linear-gradient(90deg, transparent 22%, black); }
 .hero::after { content: ""; position: absolute; width: min(61vw, 790px); aspect-ratio: 1.65; right: 3%; top: 26%; border-radius: 50%; border: 1px solid #e443382b; box-shadow: 0 0 0 48px #e4433808, 0 0 0 96px #e4433806; transform: rotate(-15deg); }
 .hero-image { position: absolute; inset: 0 0 0 38%; overflow: hidden; opacity: .47; background: linear-gradient(90deg, #111214 1%, transparent 57%), linear-gradient(0deg,#111214 1%,transparent 55%); filter: saturate(.66) contrast(1.13); pointer-events: none; }
-.hero-image iframe { position: absolute; left: 50%; width: auto; height: 100%; aspect-ratio: 9 / 16; max-width: 100%; border: 0; border-radius: inherit; object-fit: cover; transform: translateX(-50%); }
+.hero-image video { position: absolute; left: 50%; width: auto; height: 100%; aspect-ratio: 9 / 16; max-width: 100%; border: 0; border-radius: inherit; object-fit: cover; transform: translateX(-50%); }
 .hero-audio-toggle { position: absolute; top: 100px; right: 28px; z-index: 3; width: 44px; height: 44px; display: grid; place-items: center; padding: 10px; border: 1px solid #ffffff70; border-radius: 50%; background: #111214b8; color: #fff; cursor: pointer; }
 .hero-audio-toggle:hover { border-color: var(--red); background: #111214e8; }
 .hero-audio-toggle svg { width: 22px; height: 22px; fill: currentColor; }
 .hero-audio-toggle svg path:not(:first-child) { fill: none; stroke: currentColor; stroke-linecap: round; stroke-width: 1.7; }
-.hero-audio-toggle .audio-muted-mark { display: none; }
-.hero-audio-toggle[aria-pressed="true"] .audio-waves { display: none; }
-.hero-audio-toggle[aria-pressed="true"] .audio-muted-mark { display: block; }
+.hero-audio-toggle .audio-waves { display: none; }
+.hero-audio-toggle .audio-muted-mark { display: block; }
+.hero-audio-toggle[aria-pressed="true"] .audio-waves { display: block; }
+.hero-audio-toggle[aria-pressed="true"] .audio-muted-mark { display: none; }
 .hero-audio-toggle:focus-visible, .hear-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 .hero-content { position: relative; z-index: 2; padding-top: 76px; }
 .eyebrow { margin: 0 0 20px; color: #c1c1c1; font-size: 10px; line-height: 1.4; font-weight: 700; letter-spacing: 2px; }
