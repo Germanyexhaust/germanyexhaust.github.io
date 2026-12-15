@@ -101,7 +101,7 @@ h2 { margin: 0; font: 700 clamp(38px, 5vw, 58px)/.95 var(--font-display); letter
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .product-card { overflow: hidden; border: 1px solid #303134; background: #202123; }
 .product-photo { height: 220px; overflow: hidden; position: relative; background: #141517; }
-.product-photo iframe { position: absolute; top: 0; left: 0; width: 125%; height: 125%; border: 0; transform: scale(0.8); transform-origin: top left; }
+.product-photo iframe { position: absolute !important; top: 0 !important; left: 0 !important; width: 125% !important; max-width: none !important; height: 125% !important; border: 0 !important; transform: scale(0.8) !important; transform-origin: top left !important; }
 .product-info { padding: 17px; }
 .product-type { color: #f16a60; font-size: 9px; font-weight: 700; letter-spacing: 1.1px; text-transform: uppercase; }
 .product-info h3 { min-height: 42px; margin: 8px 0 11px; font: 600 20px/1.05 var(--font-display); }
