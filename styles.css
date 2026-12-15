@@ -82,7 +82,7 @@ h1 em, h2 em { color: var(--red); font-style: normal; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 38px; }
 .section-heading .eyebrow { margin-bottom: 10px; }
 h2 { margin: 0; font: 700 clamp(38px, 5vw, 58px)/.95 var(--font-display); letter-spacing: .2px; }
-.heading-copy { max-width: 380px; margin: 0 0 2px; color: var(--ink); font-size: 12px; line-height: 1.8; }
+.heading-copy { max-width: 380px; margin: 0 0 2px; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .build-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
 .build-card { position: relative; min-height: 320px; overflow: hidden; background: #242527; }
 .build-card img { width: 100%; height: 100%; min-height: 320px; position: absolute; inset: 0; object-fit: cover; opacity: .62; filter: saturate(.75); transition: transform .45s, opacity .3s; }
