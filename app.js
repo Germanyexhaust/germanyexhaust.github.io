@@ -88,30 +88,32 @@ const hearButton = document.querySelector('.hear-button');
 const hearLabel = hearButton.querySelector('.hear-label');
 const playIcon = hearButton.querySelector('.play-icon');
 const audioToggle = document.querySelector('.hero-audio-toggle');
-let heroPlayer;
-let playerReady = false;
-let videoMuted = false;
+
+let videoMuted = true;
 
 function updateAudioControls() {
   const label = videoMuted ? 'Hear the difference' : 'Mute';
-  hearLabel.textContent = label;
-  hearButton.setAttribute('aria-pressed', String(!videoMuted));
-  playIcon.textContent = videoMuted ? '▶' : 'Ⅱ';
-  audioToggle.setAttribute('aria-label', videoMuted ? 'Unmute video' : 'Mute video');
-  audioToggle.setAttribute('title', videoMuted ? 'Unmute video' : 'Mute video');
-  audioToggle.setAttribute('aria-pressed', String(!videoMuted));
+  if (hearLabel) hearLabel.textContent = label;
+  if (hearButton) hearButton.setAttribute('aria-pressed', String(!videoMuted));
+  if (playIcon) playIcon.textContent = videoMuted ? '▶' : '⏸';
+  if (audioToggle) {
+    audioToggle.setAttribute('aria-label', videoMuted ? 'Unmute video' : 'Mute video');
+    audioToggle.setAttribute('title', videoMuted ? 'Unmute video' : 'Mute video');
+    audioToggle.setAttribute('aria-pressed', String(!videoMuted));
+  }
 }
 
 function setVideoMuted(muted) {
   videoMuted = muted;
   updateAudioControls();
 
-  if (!playerReady) return;
-  if (muted) {
-    heroPlayer.mute();
-  } else {
-    heroPlayer.unMute();
-    heroPlayer.setVolume(100);
+  if (!heroVideo) return;
+  heroVideo.muted = muted;
+  if (!muted) {
+    heroVideo.volume = 1.0;
+    if (heroVideo.paused) {
+      heroVideo.play().catch(() => {});
+    }
   }
 }
 
@@ -121,32 +123,24 @@ function unmuteHeroVideo() {
   setVideoMuted(false);
 }
 
-function initializeHeroPlayer() {
-  heroPlayer = new window.YT.Player(heroVideo, {
-    events: {
-      onReady() {
-        playerReady = true;
-        if (videoMuted) {
-          heroPlayer.mute();
-        } else {
-          heroPlayer.unMute();
-          heroPlayer.setVolume(100);
-        }
-      }
-    }
+if (hero) {
+  hero.addEventListener('click', unmuteHeroVideo);
+  hero.addEventListener('touchstart', unmuteHeroVideo, { passive: true });
+}
+if (hearButton) {
+  hearButton.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setVideoMuted(!videoMuted);
+  });
+}
+if (audioToggle) {
+  audioToggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setVideoMuted(!videoMuted);
   });
 }
 
-window.onYouTubeIframeAPIReady = initializeHeroPlayer;
-const youtubeApi = document.createElement('script');
-youtubeApi.src = 'https://www.youtube.com/iframe_api';
-document.head.append(youtubeApi);
-
-hero.addEventListener('click', unmuteHeroVideo);
-hero.addEventListener('touchstart', unmuteHeroVideo, { passive: true });
-hearButton.addEventListener('click', () => setVideoMuted(!videoMuted));
-audioToggle.addEventListener('click', () => setVideoMuted(!videoMuted));
-updateAudioControls();
+setVideoMuted(true);
 
 function renderProducts(filter = 'all') {
   const visibleProducts = filter === 'all'
