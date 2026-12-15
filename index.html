@@ -32,15 +32,22 @@
     <main>
       <section class="hero" id="home">
         <div class="hero-image">
-          <iframe src="https://www.youtube.com/embed/ukP13CF7los?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=ukP13CF7los&amp;playsinline=1" title="Golf Mk7 Sport Exhaust Upgrade" allow="autoplay; encrypted-media; picture-in-picture"></iframe>
+          <iframe id="hero-video" src="https://www.youtube.com/embed/ukP13CF7los?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=ukP13CF7los&amp;playsinline=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fwww.germanyexhaust.com" title="Golf Mk7 Sport Exhaust Upgrade" allow="autoplay; encrypted-media; picture-in-picture"></iframe>
         </div>
+        <button class="hero-audio-toggle" type="button" aria-label="Unmute video" aria-pressed="false" title="Unmute video">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 9v6h4l5 4V5L7 9H3z"></path>
+            <path class="audio-waves" d="M15.5 8.5a5 5 0 0 1 0 7m2.5-9.5a8.5 8.5 0 0 1 0 12"></path>
+            <path class="audio-muted-mark" d="m16 9 5 6m0-6-5 6"></path>
+          </svg>
+        </button>
         <div class="hero-content wrap">
           <p class="eyebrow"><span></span> CAIRO · PERFORMANCE EXHAUST SPECIALISTS</p>
           <h1>MAKE YOUR<br>CAR <em>SOUND</em><br>LIKE YOURS.</h1>
           <p class="hero-copy">Generations of knowledge and expertise, built into every exhaust note. Custom German-car upgrades, carefully chosen and fitted in Cairo.</p>
           <div class="hero-actions">
             <a class="button button-red" href="#products">Explore upgrades <span aria-hidden="true">↘</span></a>
-            <a class="text-link" href="#sound"><span class="play-icon">▶</span> Hear the difference</a>
+            <button class="text-link hear-button" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span><span class="hear-label">Hear the difference</span></button>
           </div>
           <div class="hero-stats" aria-label="Workshop highlights">
             <div><strong>GERMAN</strong><span>CAR FOCUS</span></div>
