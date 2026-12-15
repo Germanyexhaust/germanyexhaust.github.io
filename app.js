@@ -82,6 +82,72 @@ const productGrid = document.querySelector('#product-grid');
 const buildGrid = document.querySelector('#featured-builds');
 const videoGrid = document.querySelector('#video-grid');
 
+const hero = document.querySelector('.hero');
+const heroVideo = document.querySelector('#hero-video');
+const hearButton = document.querySelector('.hear-button');
+const hearLabel = hearButton.querySelector('.hear-label');
+const playIcon = hearButton.querySelector('.play-icon');
+const audioToggle = document.querySelector('.hero-audio-toggle');
+let heroPlayer;
+let playerReady = false;
+let videoMuted = true;
+
+function updateAudioControls() {
+  const label = videoMuted ? 'Hear the difference' : 'Mute';
+  hearLabel.textContent = label;
+  hearButton.setAttribute('aria-pressed', String(!videoMuted));
+  playIcon.textContent = videoMuted ? '▶' : 'Ⅱ';
+  audioToggle.setAttribute('aria-label', videoMuted ? 'Unmute video' : 'Mute video');
+  audioToggle.setAttribute('title', videoMuted ? 'Unmute video' : 'Mute video');
+  audioToggle.setAttribute('aria-pressed', String(!videoMuted));
+}
+
+function setVideoMuted(muted) {
+  videoMuted = muted;
+  updateAudioControls();
+
+  if (!playerReady) return;
+  if (muted) {
+    heroPlayer.mute();
+  } else {
+    heroPlayer.unMute();
+    heroPlayer.setVolume(100);
+  }
+}
+
+function unmuteHeroVideo() {
+  hero.removeEventListener('click', unmuteHeroVideo);
+  hero.removeEventListener('touchstart', unmuteHeroVideo);
+  setVideoMuted(false);
+}
+
+function initializeHeroPlayer() {
+  heroPlayer = new window.YT.Player(heroVideo, {
+    events: {
+      onReady() {
+        playerReady = true;
+        if (videoMuted) {
+          heroPlayer.mute();
+        } else {
+          heroPlayer.unMute();
+          heroPlayer.setVolume(100);
+        }
+      }
+    }
+  });
+}
+
+window.onYouTubeIframeAPIReady = initializeHeroPlayer;
+const youtubeApi = document.createElement('script');
+youtubeApi.src = 'https://www.youtube.com/iframe_api';
+document.head.append(youtubeApi);
+
+hero.addEventListener('click', unmuteHeroVideo);
+hero.addEventListener('touchstart', unmuteHeroVideo, { passive: true });
+hearButton.addEventListener('click', () => setVideoMuted(!videoMuted));
+audioToggle.addEventListener('click', () => setVideoMuted(!videoMuted));
+updateAudioControls();
+
 function renderProducts(filter = 'all') {
   const visibleProducts = filter === 'all'
     ? PRODUCTS
