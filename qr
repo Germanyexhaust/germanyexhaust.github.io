@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Germany Exhaust | Official Links</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        carbon: {
+                            950: '#0a0a0c',
+                            900: '#101014',
+                            800: '#141418',
+                            700: '#1c1c22',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle carbon/grid background texture */
+        body {
+            background-color: #0a0a0c;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(239, 68, 68, 0.14) 0%, rgba(245, 158, 11, 0.05) 30%, transparent 65%),
+                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 28px 28px, 28px 28px;
+            background-position: center top, center center, center center;
+            color: #f4f4f5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Subtle entrance animation */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-up {
+            opacity: 0;
+            animation: fadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Glassmorphism link card hover behavior */
+        .link-card {
+            background: rgba(20, 20, 24, 0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-2px);
+            background: rgba(26, 26, 32, 0.92);
+            border-color: rgba(239, 68, 68, 0.45);
+            box-shadow: 0 10px 28px -8px rgba(239, 68, 68, 0.22), 0 0 0 1px rgba(245, 158, 11, 0.12);
+        }
+
+        .link-card:hover .arrow-slide {
+            transform: translateX(4px);
+            color: #f59e0b;
+        }
+
+        .arrow-slide {
+            transition: transform 0.22s ease, color 0.22s ease;
+        }
+
+        /* Emerald variant for WhatsApp */
+        .link-card-emerald:hover {
+            border-color: rgba(16, 185, 129, 0.55);
+            box-shadow: 0 10px 28px -8px rgba(16, 185, 129, 0.25);
+        }
+        .link-card-emerald:hover .arrow-slide {
+            color: #34d399;
+        }
+
+        /* Toast transition */
+        #toast {
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+        #toast.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+            pointer-events: auto;
+        }
+        #toast.hide {
+            opacity: 0;
+            transform: translate(-50%, 16px);
+            pointer-events: none;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center px-4 py-8 sm:py-12 selection:bg-red-500/30 selection:text-red-200">
+
+    <!-- Main Centered Container (max-w-lg) -->
+    <main class="w-full max-w-lg relative">
+
+        <!-- Top-Right Share / Copy Page Link Button -->
+        <div class="flex justify-end mb-2 animate-fade-up" style="animation-delay: 0.05s;">
+            <button id="shareBtn" type="button" aria-label="Share page link"
+                class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-carbon-800/80 border border-white/10 text-zinc-300 hover:text-white hover:border-red-500/50 hover:bg-carbon-700/90 transition-all duration-200 text-xs font-medium shadow-lg backdrop-blur-md">
+                <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                </svg>
+                <span>Share</span>
+            </button>
+        </div>
+
+        <!-- 1. Profile Header -->
+        <header class="flex flex-col items-center text-center mb-8 animate-fade-up" style="animation-delay: 0.1s;">
+            <!-- Avatar with Red-to-Amber Glowing Ring -->
+            <div class="relative mb-4">
+                <div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-red-600 via-amber-500 to-red-500 opacity-75 blur-sm"></div>
+                <div class="relative w-28 h-28 rounded-full p-[3px] bg-gradient-to-tr from-red-600 via-amber-400 to-zinc-300 shadow-2xl">
+                    <img 
+                        src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=400&q=80" 
+                        alt="Germany Exhaust"
+                        onerror="this.onerror=null;this.src='https://placehold.co/300x300/141418/ef4444?text=GE';"
+                        class="w-full h-full object-cover rounded-full bg-carbon-900"
+                    >
+                </div>
+                <!-- Verified Badge -->
+                <div class="absolute bottom-1 right-1 bg-carbon-950 rounded-full p-0.5 shadow-md" title="Verified Official Account">
+                    <svg class="w-6 h-6 text-amber-400" viewBox="0 0 24 24" fill="currentColor">
+                        <path fill-rule="evenodd" d="M8.603 3.799A4.49 4.49 0 0112 2.25c1.357 0 2.573.6 3.397 1.549a4.49 4.49 0 013.498 1.307 4.491 4.491 0 011.307 3.497A4.49 4.49 0 0121.75 12a4.49 4.49 0 01-1.549 3.397 4.491 4.491 0 01-1.307 3.497 4.491 4.491 0 01-3.497 1.307A4.49 4.49 0 0112 21.75a4.49 4.49 0 01-3.397-1.549 4.49 4.49 0 01-3.498-1.306 4.491 4.491 0 01-1.307-3.498A4.49 4.49 0 012.25 12c0-1.357.6-2.573 1.549-3.397a4.49 4.49 0 011.307-3.497 4.49 4.49 0 013.497-1.307zm7.007 6.387a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Brand Name -->
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                Germany <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-amber-400">Exhaust</span>
+            </h1>
+
+            <!-- 2-Line Bio -->
+            <p class="mt-2.5 text-sm sm:text-[15px] text-zinc-400 leading-relaxed max-w-sm">
+                Premium custom exhaust systems, performance upgrades &amp; precision welding. Upgrade your sound &amp; power today.
+            </p>
+
+            <!-- Quick-Access Social SVG Icon Row -->
+            <div class="mt-5 flex items-center justify-center flex-wrap gap-2.5">
+                <!-- WhatsApp -->
+                <a href="http://wa.link/qwc9z3" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-emerald-400 hover:border-emerald-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+                </a>
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/germanyexhaust.shop" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-pink-400 hover:border-pink-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/germanyexhaust.shop" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-blue-400 hover:border-blue-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                </a>
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@germanyexhaust" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-cyan-400 hover:border-cyan-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                </a>
+                <!-- Website -->
+                <a href="http://www.germanyexhaust.com" target="_blank" rel="noopener noreferrer" aria-label="Official Website"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-amber-400 hover:border-amber-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                </a>
+                <!-- Google Maps -->
+                <a href="https://goo.gl/maps/g1RiaGhSgaJRBNQE9" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"
+                   class="w-10 h-10 rounded-full bg-carbon-800/90 border border-white/10 flex items-center justify-center text-zinc-300 hover:text-red-400 hover:border-red-500/50 hover:scale-110 transition-all duration-200 shadow-md">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </a>
+            </div>
+        </header>
+
+        <!-- 2. Featured Section (Top Priority) -->
+        <section class="space-y-4 mb-9 animate-fade-up" style="animation-delay: 0.2s;">
+            <!-- Primary Featured Image Card: Official Website -->
+            <a href="http://www.germanyexhaust.com" target="_blank" rel="noopener noreferrer"
+               class="group relative block w-full overflow-hidden rounded-2xl border border-white/15 shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:border-red-500/60 hover:shadow-red-500/20">
+                <div class="relative h-44 sm:h-48 w-full">
+                    <img 
+                        src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=900&q=80" 
+                        alt="Germany Exhaust Performance Catalog"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x400/141418/f59e0b?text=Germany+Exhaust';"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    >
+                    <!-- Dark Gradient Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-carbon-950 via-carbon-950/70 to-black/25"></div>
+                    
+                    <!-- Badge -->
+                    <div class="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-600/90 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider shadow-lg">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-300 animate-pulse"></span>
+                        Official Store
+                    </div>
+
+                    <!-- Content Bottom -->
+                    <div class="absolute bottom-0 inset-x-0 p-4 sm:p-5 flex items-end justify-between gap-3">
+                        <div>
+                            <h2 class="text-lg sm:text-xl font-bold text-white group-hover:text-amber-300 transition-colors">
+                                Visit Our Official Website
+                            </h2>
+                            <p class="text-xs sm:text-sm text-zinc-300 mt-0.5 line-clamp-2">
+                                Explore our full catalog of exhaust systems &amp; performance parts
+                            </p>
+                        </div>
+                        <div class="shrink-0 w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white group-hover:bg-red-600 group-hover:border-red-500 transition-all duration-200">
+                            <svg class="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Secondary Featured Card: WhatsApp Direct -->
+            <a href="http://wa.link/qwc9z3" target="_blank" rel="noopener noreferrer"
+               class="link-card link-card-emerald group flex items-center gap-4 p-4 rounded-2xl border-emerald-500/25 bg-gradient-to-r from-emerald-950/40 via-carbon-800/85 to-carbon-800/85">
+                <div class="shrink-0 w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+                </div>
+                <div class="flex-1 min-w-0">
+                    <div class="flex items-center gap-2">
+                        <h3 class="text-base font-bold text-white truncate">WhatsApp Direct</h3>
+                        <span class="px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Fast Reply</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-zinc-400 mt-0.5">Get instant quotes, book an appointment &amp; expert advice</p>
+                </div>
+                <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </section>
+
+        <!-- 3. Categorized Social Links -->
+        <div class="space-y-8">
+
+            <!-- Section: Social Media -->
+            <section class="animate-fade-up" style="animation-delay: 0.3s;">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-zinc-400 px-1 mb-3 flex items-center gap-2">
+                    <span class="w-4 h-[2px] bg-gradient-to-r from-red-500 to-amber-500 rounded-full"></span>
+                    Social Media
+                </h2>
+                <div class="space-y-3">
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/germanyexhaust.shop" target="_blank" rel="noopener noreferrer"
+                       class="link-card flex items-center gap-4 p-3.5 rounded-2xl">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-gradient-to-tr from-amber-500/20 via-pink-500/20 to-purple-500/20 border border-white/10 flex items-center justify-center text-pink-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Follow @germanyexhaust.shop</h3>
+                            <p class="text-xs text-zinc-400 truncate">Daily builds, sound clips &amp; reels</p>
+                        </div>
+                        <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/@germanyexhaust" target="_blank" rel="noopener noreferrer"
+                       class="link-card flex items-center gap-4 p-3.5 rounded-2xl">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-cyan-500/15 border border-white/10 flex items-center justify-center text-cyan-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Watch @germanyexhaust</h3>
+                            <p class="text-xs text-zinc-400 truncate">Exhaust notes, revs &amp; shop highlights</p>
+                        </div>
+                        <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/germanyexhaust.shop" target="_blank" rel="noopener noreferrer"
+                       class="link-card flex items-center gap-4 p-3.5 rounded-2xl">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-blue-500/15 border border-white/10 flex items-center justify-center text-blue-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Germany Exhaust Shop</h3>
+                            <p class="text-xs text-zinc-400 truncate">Updates, photos &amp; customer community</p>
+                        </div>
+                        <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Section: Payments & Reviews -->
+            <section class="animate-fade-up" style="animation-delay: 0.4s;">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-zinc-400 px-1 mb-3 flex items-center gap-2">
+                    <span class="w-4 h-[2px] bg-gradient-to-r from-red-500 to-amber-500 rounded-full"></span>
+                    Payments &amp; Reviews
+                </h2>
+                <div class="space-y-3">
+                    <!-- InstaPay Card with One-Click Copy Button -->
+                    <div class="link-card flex items-center gap-3 p-3.5 rounded-2xl">
+                        <a href="https://ipn.eg/S/name/instapay/01288363022" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 flex-1 min-w-0">
+                            <div class="shrink-0 w-11 h-11 rounded-xl bg-purple-500/15 border border-purple-500/25 flex items-center justify-center text-purple-300">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/>
+                                </svg>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Pay via InstaPay</h3>
+                                <p class="text-xs text-zinc-400 truncate">Fast &amp; secure transfer • 01288363022</p>
+                            </div>
+                        </a>
+                        <button id="copyInstapayBtn" type="button" title="Copy InstaPay number"
+                            class="shrink-0 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-purple-500/20 border border-white/10 hover:border-purple-400/40 text-zinc-300 hover:text-purple-200 text-xs font-medium transition-colors flex items-center gap-1.5">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                            </svg>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+
+                    <!-- Google Review -->
+                    <a href="https://g.page/r/CcetjBY7LxVbEBM/review" target="_blank" rel="noopener noreferrer"
+                       class="link-card flex items-center gap-4 p-3.5 rounded-2xl">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/25 flex items-center justify-center text-amber-400">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Leave a Google Review</h3>
+                            <p class="text-xs text-zinc-400 truncate">Loved your build? Share your experience!</p>
+                        </div>
+                        <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Section: Location & Directions -->
+            <section class="animate-fade-up" style="animation-delay: 0.5s;">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-zinc-400 px-1 mb-3 flex items-center gap-2">
+                    <span class="w-4 h-[2px] bg-gradient-to-r from-red-500 to-amber-500 rounded-full"></span>
+                    Location &amp; Directions
+                </h2>
+                <div class="space-y-3">
+                    <!-- Google Maps Link Card -->
+                    <a href="https://goo.gl/maps/g1RiaGhSgaJRBNQE9" target="_blank" rel="noopener noreferrer"
+                       class="link-card flex items-center gap-4 p-3.5 rounded-2xl">
+                        <div class="shrink-0 w-11 h-11 rounded-xl bg-red-500/15 border border-red-500/25 flex items-center justify-center text-red-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-sm sm:text-[15px] font-semibold text-white truncate">Open in Google Maps</h3>
+                            <p class="text-xs text-zinc-400 truncate">Get turn-by-turn directions to our workshop</p>
+                        </div>
+                        <svg class="arrow-slide w-5 h-5 text-zinc-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+
+                    <!-- Embedded Interactive Map Card -->
+                    <div class="overflow-hidden rounded-2xl border border-white/10 bg-carbon-800/80 shadow-xl p-1.5">
+                        <div class="w-full h-64 rounded-xl overflow-hidden bg-carbon-900">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.8431206740174!2d31.337676599999998!3d30.012660699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583f37f8920643%3A0x5b152f3b168cadc7!2z2KfZhNin2YTZhdin2YbZitipINmE2YTYtNmD2YXYp9mG2KfYqg!5e0!3m2!1sen!2seg!4v1797815937132!5m2!1sen!2seg" 
+                                width="1024" 
+                                height="600" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                class="w-full h-full">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 4. Minimal Footer -->
+        <footer class="mt-10 pb-4 text-center animate-fade-up" style="animation-delay: 0.6s;">
+            <p class="text-xs text-zinc-500">
+                &copy; 2026 Germany Exhaust. All rights reserved.
+            </p>
+        </footer>
+    </main>
+
+    <!-- Sleek Toast Notification -->
+    <div id="toast" class="hide fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-4 py-2.5 rounded-full bg-carbon-800/95 border border-amber-500/40 text-white text-xs font-medium shadow-2xl backdrop-blur-md">
+        <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+        <span id="toastMessage">Copied to clipboard!</span>
+    </div>
+
+    <!-- Vanilla JS Interactions -->
+    <script>
+        (function () {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            const shareBtn = document.getElementById('shareBtn');
+            const copyInstapayBtn = document.getElementById('copyInstapayBtn');
+            let toastTimer = null;
+
+            // Show toast notification
+            function showToast(msg) {
+                toastMessage.textContent = msg;
+                toast.classList.remove('hide');
+                toast.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toast.classList.remove('show');
+                    toast.classList.add('hide');
+                }, 2600);
+            }
+
+            // Copy helper with iframe-safe fallback
+            function copyText(text, successMsg) {
+                try {
+                    const tempInput = document.createElement('textarea');
+                    tempInput.value = text;
+                    tempInput.setAttribute('readonly', '');
+                    tempInput.style.position = 'fixed';
+                    tempInput.style.opacity = '0';
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+                    showToast(successMsg);
+                } catch (err) {
+                    showToast('Unable to copy');
+                }
+            }
+
+            // Share / Copy page link button
+            if (shareBtn) {
+                shareBtn.addEventListener('click', () => {
+                    copyText(window.location.href, 'Page link copied to clipboard!');
+                });
+            }
+
+            // One-click copy InstaPay number
+            if (copyInstapayBtn) {
+                copyInstapayBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    copyText('01288363022', 'InstaPay number copied: 01288363022');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
