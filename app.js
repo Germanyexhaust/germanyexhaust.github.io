@@ -1,5 +1,5 @@
 const PIN_BASE = 'https://assets.pinterest.com/ext/embed.html?id=';
-const WHATSAPP_SHARE = 'https://wa.link/57amyl';
+const WHATSAPP_SHARE = 'https://wa.link/svq3j9';
 
 const PRODUCTS = [
   {
