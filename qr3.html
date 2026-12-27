@@ -406,14 +406,23 @@
     </div>
 
     <!-- External Config & Dynamic Link Binding -->
-    <script src="js/config.js"></script>
+   <script src="js/config.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            const isSafeHttpsUrl = (value) => {
+                try {
+                    const parsed = new URL(value);
+                    return parsed.protocol === 'https:';
+                } catch {
+                    return false;
+                }
+            };
+
             if (typeof CONFIG !== 'undefined' && CONFIG.links) {
                 document.querySelectorAll('[data-link]').forEach((el) => {
                     const key = el.getAttribute('data-link');
                     const url = CONFIG.links[key];
-                    if (!url) return;
+                    if (!url || !isSafeHttpsUrl(url)) return;
 
                     if (el.tagName === 'IFRAME') {
                         el.src = url;
@@ -448,20 +457,28 @@
                 copyBtn.addEventListener('click', async () => {
                     const pageUrl = window.location.href;
                     try {
-                        await navigator.clipboard.writeText(pageUrl);
-                        showToast();
+                        if (navigator.clipboard && window.isSecureContext) {
+                            await navigator.clipboard.writeText(pageUrl);
+                            showToast();
+                            return;
+                        }
+                        throw new Error('Clipboard API unavailable');
                     } catch {
-                        const tempInput = document.createElement('input');
-                        tempInput.value = pageUrl;
-                        document.body.appendChild(tempInput);
-                        tempInput.select();
+                        // Fallback for Instagram / TikTok / Facebook in-app browsers on iOS & Android
+                        const textArea = document.createElement('textarea');
+                        textArea.value = pageUrl;
+                        textArea.setAttribute('readonly', '');
+                        textArea.style.position = 'fixed';
+                        textArea.style.opacity = '0';
+                        document.body.appendChild(textArea);
+                        textArea.focus();
+                        textArea.select();
+                        textArea.setSelectionRange(0, 99999);
                         document.execCommand('copy');
-                        document.body.removeChild(tempInput);
+                        document.body.removeChild(textArea);
                         showToast();
                     }
                 });
             }
         });
     </script>
-</body>
-</html>
