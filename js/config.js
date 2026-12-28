@@ -1,7 +1,7 @@
 const CONFIG = {
   links: {
-    website: "index.html",
-    whatsapp: "http://wa.link/qwc9z3",
+    website: "https://www.germanyexhaust.github.io",
+    whatsapp: "https://wa.link/qwc9z3",
     instagram: "https://www.instagram.com/germanyexhaust.shop",
     tiktok: "https://www.tiktok.com/@germanyexhaust",
     facebook: "https://www.facebook.com/germanyexhaust.shop",
