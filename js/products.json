@@ -317,8 +317,8 @@
     "title1": "Upower Dual Polished Stainless Steel Exhaust Tip",
     "title2": "polished stainless steel",
     "category": "Exhaust Tips",
-    "categoryPath": ["Exhaust Tips", "HKS", "Dual",],
-    "tags": ["polished", "exhaust", "tip"],
+    "categoryPath": ["Exhaust Tips", "Dual"],
+    "tags": ["Exhaust Tips"],
     "image": "img/hks-dual-02.jpg",
     "price": null,
     "inStock": true
