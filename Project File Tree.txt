@@ -1,0 +1,16 @@
+germanyexhaust-site/
+├── index.html
+├── products.html
+├── contact.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js          # Shared config loader, mobile nav, utilities
+│   ├── home.js         # Dynamic renderer for index.html
+│   ├── products.js     # Filter/search catalog, image resolver, quick-view modal
+│   ├── contact.js      # Dynamic renderer for contact.html + copy-to-clipboard
+│   ├── index.json      # Home page content & copy
+│   ├── products.json   # Product catalog schema & starter data
+│   └── contact.json    # Social, messaging, map, and phone action links
+└── img/
+    └── placeholder.svg # Graceful fallback image if remote/local image fails

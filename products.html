@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <title>Product Catalog | Germany Exhaust</title>
+    <meta
+      name="description"
+      content="Browse Germany Exhaust's full catalog of downpipes, cat-back systems, mufflers, carbon fiber tips, and accessories by brand and model."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Product Catalog | Germany Exhaust" />
+    <meta
+      property="og:description"
+      content="Filter downpipes, exhaust systems, mufflers, and exhaust tips by car brand, model, and style."
+    />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/Germanyexhaust/germanyexhaust.github.io/main/img/downpipe-b58.jpeg"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span data-brand-name>Germany Exhaust</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          ☰
+        </button>
+        <nav class="site-nav" aria-label="Primary" data-site-nav>
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="products.html" class="nav-link active">Products</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Product Catalog</h1>
+          <p data-result-count>Loading products...</p>
+        </div>
+
+        <div class="catalog-controls">
+          <label for="catalog-search" class="sr-only">Search products</label>
+          <input
+            id="catalog-search"
+            type="search"
+            class="search-input"
+            placeholder="Search by SKU, brand, model, or part..."
+            data-search-input
+          />
+          <div class="subfilter-stack" data-filter-levels aria-label="Product categories"></div>
+          <div class="active-path" data-active-path></div>
+        </div>
+
+        <div class="product-grid" data-product-grid></div>
+      </div>
+    </main>
+
+    <!-- Floating Back-to-Top Button -->
+    <button
+      type="button"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+      data-back-to-top
+    >
+      &uarr;
+    </button>
+
+    <!-- Product Quick-View Modal -->
+    <div
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      data-modal-backdrop
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <span class="product-category" data-modal-category></span>
+          <button type="button" class="modal-close" aria-label="Close" data-modal-close>
+            &times;
+          </button>
+        </div>
+        <div class="modal-media">
+          <img
+            src="img/placeholder.svg"
+            alt=""
+            data-modal-img
+            onerror="this.onerror=null;this.src='img/placeholder.svg';"
+          />
+        </div>
+        <p style="margin: 0 0 0.3rem; color: var(--text-muted); font-size: 0.85rem" data-modal-sku></p>
+        <h2 style="margin: 0 0 0.35rem" data-modal-title1></h2>
+        <p style="margin: 0 0 0.75rem; color: var(--text-muted)" data-modal-title2></p>
+        <span class="price-badge is-quoted" data-modal-price>Ask for Price</span>
+        <div class="modal-actions">
+          <a class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" data-modal-inquiry>
+            Inquire on WhatsApp
+          </a>
+          <a class="btn btn-secondary" data-modal-call>Call Now</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p style="margin: 0">
+          &copy; <span data-current-year></span> <span data-brand-name></span>. All rights reserved.
+        </p>
+        <a href="contact.html">Need help fitting? Contact us</a>
+      </div>
+    </footer>
+
+    <script type="module" src="js/products.js"></script>
+  </body>
+</html>
