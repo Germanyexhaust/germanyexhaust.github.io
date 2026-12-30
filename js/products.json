@@ -122,12 +122,12 @@
   {
     "id": 11,
     "sku": "GE-TIPS-AK-003",
-    "title1": "Akrapovic Single Brushed Stainless Exhaust Tip",
+    "title1": "Matte Carbon Fiber Exhaust Tips",
     "title2": "Universal Exhaust Tip",
     "category": "Exhaust Tips",
-    "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
-    "tags": ["Akrapovic", "Exhaust Tips", "Single", "Brushed", "Stainless"],
-    "image": "img/tips-akrapovic-001.jpeg",
+    "categoryPath": ["Exhaust Tips", "Single"],
+    "tags": ["Exhaust Tips", "Single", "Carbon Fiber", "Stainless"],
+    "image": "img/tip-25-4.jpeg",
     "price": null,
     "inStock": true
   },
