@@ -7,10 +7,10 @@ const DEFAULT_CONFIG = {
   whatsapp: "201288363022",
   email: "info@germanyexhaust.com",
   address: "El Mokattam, Cairo, Egypt",
-  mapUrl: "https://maps.google.com/?q=Cairo,Egypt",
-  instagram: "",
-  facebook: "",
-  tiktok: "",
+  mapUrl: "https://maps.app.goo.gl/WJEjesS9J1JMUkFQ7",
+  instagram: "https://www.instagram.com/germanyexhaust.shop",
+  facebook: "https://www.facebook.com/germanyexhaust.shop",
+  tiktok: "https://www.tiktok.com/@germanyexhaust",
   imageBaseUrl:
     "https://raw.githubusercontent.com/Germanyexhaust/germanyexhaust.github.io/main/img/",
 };
