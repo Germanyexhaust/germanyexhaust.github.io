@@ -3,8 +3,8 @@ const REMOTE_CONFIG_URL =
 
 const DEFAULT_CONFIG = {
   brandName: "Germany Exhaust",
-  phone: "+201000000000",
-  whatsapp: "201000000000",
+  phone: "+201288363022",
+  whatsapp: "201288363022",
   email: "info@germanyexhaust.com",
   address: "El Mokattam, Cairo, Egypt",
   mapUrl: "https://maps.google.com/?q=Cairo,Egypt",
