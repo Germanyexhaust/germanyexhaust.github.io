@@ -146,12 +146,12 @@
   {
     "id": 13,
     "sku": "GE-TIPS-AK-005",
-    "title1": "Akrapovic Single Carbon Fiber Exhaust Tip (111)",
-    "title2": "Carbon Fiber Finish",
+    "title1": "Universal Dual Outlet Carbon Fiber Exhaust Tip",
+    "title2": "Matte Carbon Fiber",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
-    "tags": ["Akrapovic", "Exhaust Tips", "Single", "Carbon Fiber"],
-    "image": "img/Tips-Single-Akrapovic-carbon-fiber-111.jpeg",
+    "tags": ["Exhaust Tips", "Single", "Carbon Fiber"],
+    "image": "img/tips-matt-218.jpeg",
     "price": null,
     "inStock": true
   },
