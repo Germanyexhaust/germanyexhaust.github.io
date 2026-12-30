@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Germany Exhaust | Performance Exhaust Systems"
+  },
+  "hero": {
+    "badge": "Precision Performance",
+    "title": "Engineered Exhaust Systems Built for Sound & Flow",
+    "subtitle": "Explore stainless-steel downpipes, cat-back exhausts, mufflers, tips, and motorcycle upgrades ready for fast inquiry.",
+    "primaryCta": { "label": "Browse Products", "href": "products.html" },
+    "secondaryCta": { "label": "Contact Team", "href": "contact.html" }
+  },
+  "valueProps": {
+    "title": "Why Drivers Choose Us",
+    "subtitle": "Durable fabrication and direct fitment support across automotive and motorcycle builds.",
+    "items": [
+      {
+        "title": "TIG-Welded Quality",
+        "description": "High-grade stainless construction designed for heat durability and clean flow."
+      },
+      {
+        "title": "Exact Fitment Support",
+        "description": "Match SKU numbers directly with our specialists via WhatsApp or phone."
+      },
+      {
+        "title": "Car & Motorcycle Range",
+        "description": "From downpipes and tips to full exhaust upgrades and accessories."
+      }
+    ]
+  },
+  "ctaBanner": {
+    "title": "Looking for a specific SKU or custom fit?",
+    "description": "Message our team directly for availability, compatibility, and pricing.",
+    "button": { "label": "Get in Touch", "href": "contact.html" }
+  }
+}

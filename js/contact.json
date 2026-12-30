@@ -1,0 +1,40 @@
+{
+  "title": "Contact Us",
+  "subtitle": "Reach our team instantly using one-tap calling, WhatsApp messaging, or directions.",
+  "channels": [
+    {
+      "type": "phone",
+      "label": "Call Sales & Support",
+      "value": "+201000000000",
+      "actionLabel": "Call Now",
+      "copyable": true,
+      "external": false
+    },
+    {
+      "type": "whatsapp",
+      "label": "WhatsApp Inquiry",
+      "value": "+201000000000",
+      "message": "Hello Germany Exhaust, I have a question about a product.",
+      "actionLabel": "Message on WhatsApp",
+      "copyable": true,
+      "external": true
+    },
+    {
+      "type": "email",
+      "label": "Email",
+      "value": "info@germanyexhaust.com",
+      "actionLabel": "Send Email",
+      "copyable": true,
+      "external": false
+    },
+    {
+      "type": "map",
+      "label": "Location",
+      "value": "Cairo, Egypt",
+      "href": "https://maps.google.com/?q=Cairo,Egypt",
+      "actionLabel": "Open in Maps",
+      "copyable": false,
+      "external": true
+    }
+  ]
+}

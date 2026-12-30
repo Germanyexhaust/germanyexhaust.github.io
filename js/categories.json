@@ -1,0 +1,61 @@
+{
+  "BMW": ["2-Series", "3-Series", "4-Series", "5-Series", "X-Series", "Z-Series"],
+  "Volkswagen": {
+    "Passat": ["B5", "B6", "B7", "B8", "Passat CC", "Passat GLI", "Passat"],
+    "Golf": ["Golf Mk4", "Golf Mk5", "Golf Mk6", "Golf Mk7"],
+    "Jetta": ["Mk4", "Mk5", "Mk6", "Mk7"]
+  },
+  "Mercedes": ["A-Class", "C-Class", "E-Class", "G-Class"],
+  "Porsche": ["Boxster", "Cayman", "Macan", "Cayenne", "Panamera", "Taycan"],
+  "Ferrari": [],
+  "Jaguar": ["XE", "XFR", "F-Type"],
+  "Skoda": ["Superb", "Octavia", "VRS", "A5", "A6", "A7", "A8"],
+  "Toyota": ["Supra", "Land Cruiser"],
+  "Range Rover": [],
+  "Honda": [],
+  "Mitsubishi": ["Boma", "Shark"],
+  "Peugeot": ["508", "508 GT", "RCZ"],
+  "MG": ["MG 5", "MG 6"],
+  "Hyundai": ["Coupe", "Tucson", "Veloster"],
+  "Opel": ["Astra", "Insignia", "Grandland"],
+  "KIA": ["Xceed", "Cerato", "Sportage"],
+  "Renault": ["Megane", "Kadjar"],
+  "Mini Cooper": ["Mini Cooper", "Mini Cooper S", "Mini Cooper JCW"],
+  "Dodge": ["Dodge Charger", "Dodge Dart", "Dodge Ram"],
+  "SEAT": ["SEAT Ibiza", "SEAT Leon", "SEAT Ateca", "SEAT Formentor", "SEAT Cupra"],
+  "Downpipe": ["2.0T", "1.8T", "1.6T", "1.4T", "1.2T"],
+  "Straight Pipes": [],
+  "Exhaust": [],
+  "Upgrades": [],
+  "Muffler": {
+    "Batec Muffler": [],
+    "///GES Muffler": [],
+    "Valvetronic Muffler": ["///GES Performance", "Remus"],
+    "Resonator": ["Batec Resonator", "///GES Performance"]
+  },
+  "Exhaust Tips": {
+    "M Performance": {
+      "Single": ["Carbon fiber"],
+      "Dual": ["Carbon fiber"]
+    },
+    "Akrapovic": {
+      "Single": ["2 inch", "2.5 inch", "3 inch"],
+      "Dual": []
+    },
+    "AMG": {
+      "Dual": ["Silver", "Black"]
+    },
+    "Remus": {
+      "Single": ["Carbon fiber"],
+      "Dual": ["Carbon fiber"]
+    },
+    "HKS": {
+      "Single": {
+        "Silver": ["2 inch", "2.5 inch", "3 inch"],
+        "Black": ["2 inch", "2.5 inch", "3 inch"]
+      }
+    }
+  },
+  "Accessories": [],
+  "Motorcycle": []
+}
