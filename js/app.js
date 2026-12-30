@@ -82,6 +82,47 @@ export function showToast(message) {
   window.__toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2200);
 }
 
+async function loadFooter(config) {
+  const placeholder = document.getElementById("footer-placeholder");
+  if (!placeholder) return;
+
+  try {
+    const res = await fetch("footer.html", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    placeholder.innerHTML = await res.text();
+
+    // Populate brand name & current year inside the loaded footer
+    placeholder.querySelectorAll("[data-brand-name]").forEach((el) => {
+      el.textContent = config.brandName || DEFAULT_CONFIG.brandName;
+    });
+
+    const yearEl = placeholder.querySelector("[data-current-year]");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // Auto-fill social & contact links from your config
+    const fb = placeholder.querySelector('a[aria-label="Facebook"]');
+    if (fb && config.facebook) fb.href = config.facebook;
+
+    const ig = placeholder.querySelector('a[aria-label="Instagram"]');
+    if (ig && config.instagram) ig.href = config.instagram;
+
+    const email = placeholder.querySelector('a[aria-label="Email Us"]');
+    if (email && config.email) email.href = `mailto:${config.email}`;
+
+    const phone = placeholder.querySelector('a[aria-label="Phone / WhatsApp"]');
+    if (phone && config.whatsapp) {
+      phone.href = buildWhatsAppUrl(
+        config.whatsapp,
+        "Hello Germany Exhaust, I have a question about a product."
+      );
+      phone.target = "_blank";
+      phone.rel = "noopener";
+    }
+  } catch (err) {
+    console.error("Failed to load footer.html:", err);
+  }
+}
+
 export function initNavigation(config) {
   const brandEls = document.querySelectorAll("[data-brand-name]");
   brandEls.forEach((el) => {
@@ -90,6 +131,9 @@ export function initNavigation(config) {
 
   const yearEl = document.querySelector("[data-current-year]");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Load footer.html if #footer-placeholder exists on the page
+  loadFooter(config);
 
   const toggle = document.querySelector("[data-nav-toggle]");
   const nav = document.querySelector("[data-site-nav]");
