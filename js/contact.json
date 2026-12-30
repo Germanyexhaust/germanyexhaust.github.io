@@ -5,7 +5,7 @@
     {
       "type": "phone",
       "label": "Call Sales & Support",
-      "value": "+201000000000",
+      "value": "+201288363022",
       "actionLabel": "Call Now",
       "copyable": true,
       "external": false
@@ -13,7 +13,7 @@
     {
       "type": "whatsapp",
       "label": "WhatsApp Inquiry",
-      "value": "+201000000000",
+      "value": "+201288363022",
       "message": "Hello Germany Exhaust, I have a question about a product.",
       "actionLabel": "Message on WhatsApp",
       "copyable": true,
