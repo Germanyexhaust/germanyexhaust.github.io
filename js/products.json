@@ -1,5 +1,5 @@
 [
-  {
+{
     "id": 1,
     "sku": "GE-TIPS-MB-001",
     "title1": "Mercedes-Benz AMG Style Oval Dual Chrome Exhaust Tips",
@@ -7,7 +7,10 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "image": "img/tips-amg1.jpg",
+    "images": [
+      "img/tips-amg1.jpg",
+      "img/tips-amg-2.jpg"
+    ],
     "price": null,
     "inStock": true
   },
@@ -19,7 +22,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "image": "img/tips-amg-2.jpg",
+    "image": "img/tips-amg-5.jpg",
     "price": null,
     "inStock": true
   },
