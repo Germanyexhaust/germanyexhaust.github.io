@@ -19,16 +19,6 @@ function formatPrice(price) {
   return { label: `${price}`, isQuoted: false };
 }
 
-function getProductImages(product, baseUrl) {
-  const list =
-    Array.isArray(product.images) && product.images.length
-      ? product.images
-      : product.image
-        ? [product.image]
-        : [];
-  return list.slice(0, 3).map((src) => resolveImageUrl(src, baseUrl));
-}
-
 function getNodeAtPath(tree, path) {
   let node = tree;
   for (const key of path) {
@@ -136,38 +126,21 @@ function renderProducts() {
   const baseUrl = globalConfig.imageBaseUrl || "/img/";
   grid.innerHTML = items
     .map((p, idx) => {
-      const images = getProductImages(p, baseUrl);
-      const hasMultiple = images.length > 1;
+      const imgUrl = resolveImageUrl(p.image, baseUrl);
       const label = Array.isArray(p.categoryPath)
         ? p.categoryPath.join(" › ")
         : p.category || "";
       const priceInfo = formatPrice(p.price);
 
       return `
-        <article class="product-card" data-images='${JSON.stringify(images)}' data-img-idx="0">
+        <article class="product-card">
           <div class="product-media">
             <img
-              src="${images[0] || "img/placeholder.svg"}"
+              src="${imgUrl || "img/placeholder.svg"}"
               alt="${p.title1 || "Product"}"
               loading="lazy"
               onerror="this.onerror=null;this.src='img/placeholder.svg';"
             />
-            ${
-              hasMultiple
-                ? `
-                  <button type="button" class="card-img-nav prev" data-img-step="-1" aria-label="Previous image">‹</button>
-                  <button type="button" class="card-img-nav next" data-img-step="1" aria-label="Next image">›</button>
-                  <div class="card-img-dots">
-                    ${images
-                      .map(
-                        (_, i) =>
-                          `<button type="button" class="card-dot ${i === 0 ? "is-active" : ""}" data-img-dot="${i}" aria-label="View image ${i + 1}"></button>`
-                      )
-                      .join("")}
-                  </div>
-                `
-                : ""
-            }
           </div>
           <div class="product-body">
             <div class="product-meta">
@@ -210,9 +183,9 @@ function openModal(product) {
   const callBtn = backdrop.querySelector("[data-modal-call]");
 
   const priceInfo = formatPrice(product.price);
-  const images = getProductImages(product, globalConfig.imageBaseUrl || "/img/");
+  const imgUrl = resolveImageUrl(product.image, globalConfig.imageBaseUrl || "/img/");
 
-  img.src = images[0] || "img/placeholder.svg";
+  img.src = imgUrl || "img/placeholder.svg";
   img.alt = product.title1 || "Product";
   cat.textContent = Array.isArray(product.categoryPath)
     ? product.categoryPath.join(" › ")
@@ -312,29 +285,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   if (grid) {
     grid.addEventListener("click", (e) => {
-      const stepBtn = e.target.closest("[data-img-step]");
-      const dotBtn = e.target.closest("[data-img-dot]");
-
-      if (stepBtn || dotBtn) {
-        const card = e.target.closest(".product-card");
-        const imgs = JSON.parse(card.dataset.images || "[]");
-        if (imgs.length <= 1) return;
-
-        let nextIdx = Number(card.dataset.imgIdx || 0);
-        if (stepBtn) {
-          nextIdx = (nextIdx + Number(stepBtn.dataset.imgStep) + imgs.length) % imgs.length;
-        } else if (dotBtn) {
-          nextIdx = Number(dotBtn.dataset.imgDot);
-        }
-
-        card.dataset.imgIdx = String(nextIdx);
-        card.querySelector(".product-media img").src = imgs[nextIdx];
-        card.querySelectorAll(".card-dot").forEach((dot, i) => {
-          dot.classList.toggle("is-active", i === nextIdx);
-        });
-        return;
-      }
-
       const btn = e.target.closest("[data-open-product]");
       if (!btn) return;
       const key = decodeURIComponent(btn.dataset.openProduct);
