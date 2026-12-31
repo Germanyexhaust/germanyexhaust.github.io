@@ -7,7 +7,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "image": "img/tips-amg1.jpeg",
+    "image": "img/tips-amg1.jpg",
     "price": null,
     "inStock": true
   },
@@ -19,7 +19,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "image": "img/tips-amg-2.jpeg",
+    "image": "img/tips-amg-2.jpg",
     "price": null,
     "inStock": true
   },
@@ -31,7 +31,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Quad", "Chrome"],
-    "image": "img/tips-amg-3.jpeg",
+    "image": "img/tips-amg-3.jpg",
     "price": null,
     "inStock": true
   },
@@ -43,7 +43,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Black"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Quad", "Gloss Black"],
-    "image": "img/tips-amg-black.jpeg",
+    "image": "img/tips-amg-black.jpg",
     "price": null,
     "inStock": true
   },
@@ -55,7 +55,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Remus", "Dual", "Carbon fiber"],
     "tags": ["REMUS", "Exhaust Tips", "Carbon Fiber", "Chrome"],
-    "image": "img/tips-remus-01.jpeg",
+    "image": "img/tips-remus-01.jpg",
     "price": null,
     "inStock": true
   },
@@ -67,7 +67,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Remus", "Dual", "Carbon fiber"],
     "tags": ["REMUS", "Exhaust Tips", "Black Chrome", "Carbon Fiber"],
-    "image": "img/tips-remus-02.jpeg",
+    "image": "img/tips-remus-02.jpg",
     "price": null,
     "inStock": true
   },
@@ -79,7 +79,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Remus", "Dual"],
     "tags": ["REMUS", "Exhaust Tips", "Dual Outlet", "Y-Pipe", "Chrome"],
-    "image": "img/tips-remus-03.jpeg",
+    "image": "img/tips-remus-03.jpg",
     "price": null,
     "inStock": true
   },
@@ -115,7 +115,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Brushed"],
-    "image": "img/tips-akrapovic-82.jpeg",
+    "image": "img/tips-akrapovic-82.jpg",
     "price": null,
     "inStock": true
   },
@@ -127,7 +127,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Single"],
     "tags": ["Exhaust Tips", "Single", "Carbon Fiber", "Stainless"],
-    "image": "img/tip-25-4.jpeg",
+    "image": "img/tip-25-4.jpg",
     "price": null,
     "inStock": true
   },
@@ -139,7 +139,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Carbon Fiber"],
-    "image": "img/Tips-Single-Akrapovic-Carbon-fiber.jpeg",
+    "image": "img/tips-ak-84.jpg",
     "price": null,
     "inStock": true
   },
@@ -151,7 +151,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Exhaust Tips", "Single", "Carbon Fiber"],
-    "image": "img/tips-matt-218.jpeg",
+    "image": "img/tips-matt-218.jpg",
     "price": null,
     "inStock": true
   },
@@ -163,7 +163,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Carbon Fiber"],
-    "image": "img/Tips-Single-Akrapovic-Carbon-fiber-un.jpeg",
+    "image": "img/tips-ak-83.jpg",
     "price": null,
     "inStock": true
   },
@@ -175,7 +175,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Glossy Carbon Fiber"],
-    "image": "img/tips-akrapovic-186.jpeg",
+    "image": "img/tips-akrapovic-186.jpg",
     "price": null,
     "inStock": true
   },
@@ -187,7 +187,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Glossy Carbon Fiber"],
-    "image": "img/tips-akrapovic-185.jpeg",
+    "image": "img/tips-akrapovic-185.jpg",
     "price": null,
     "inStock": true
   },
@@ -199,7 +199,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Glossy Carbon Fiber"],
-    "image": "img/tips-akrapovic-181.jpeg",
+    "image": "img/tips-akrapovic-181.jpg",
     "price": null,
     "inStock": true
   },
@@ -211,7 +211,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Matte Titanium"],
-    "image": "img/Tips-Single-Akrapovic-Matte-Titanium-2.jpeg",
+    "image": "img/tips-ak-85.jpg",
     "price": null,
     "inStock": true
   },
@@ -223,7 +223,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Matte Titanium"],
-    "image": "img/Tips-Single-Akrapovic-Matte-Titanium-3.jpeg",
+    "image": "img/tips-ak-86.jpg",
     "price": null,
     "inStock": true
   },
@@ -235,7 +235,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Matte Titanium"],
-    "image": "img/Tips-Single-Akrapovic-Matte-Titanium-56.jpeg",
+    "image": "img/tips-ak-87.jpg",
     "price": null,
     "inStock": true
   },
@@ -247,7 +247,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
     "tags": ["Akrapovic", "Exhaust Tips", "Single", "Matte Titanium"],
-    "image": "img/Tips-Single-Akrapovic-Matte-Titanium-63.jpeg",
+    "image": "img/tips-ak-88.jpg",
     "price": null,
     "inStock": true
   },
@@ -259,7 +259,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Single", "Carbon fiber"],
     "tags": ["BMW", "M Performance", "Exhaust Tips", "Single", "Carbon Fiber"],
-    "image": "img/Tips-Single-M-Performance-Carbon-fiber-20.jpeg",
+    "image": "img/tips-ak-89.jpg",
     "price": null,
     "inStock": true
   },
@@ -283,7 +283,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "HKS", "Single", "Black"],
     "tags": ["Exhaust Tips", "Black Chrome", "Slant-Cut"],
-    "image": "img/Tips-Black Chrome Slant-Cut Exhaust.jpeg",
+    "image": "img/tips-ak-97.jpg",
     "price": null,
     "inStock": true
   },
@@ -295,7 +295,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "HKS", "Single", "Black"],
     "tags": ["Exhaust Tips", "Black Chrome", "Slant-Cut"],
-    "image": "img/Tips-Black Chrome Slant-Cut Exhaust-99.jpeg",
+    "image": "img/tips-ak-99.jpg",
     "price": null,
     "inStock": true
   },
@@ -331,7 +331,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
     "tags": ["BMW", "M Performance", "Exhaust Tips", "Quad", "Matte Carbon"],
-    "image": "img/tips-bmwm-performance-022.jpeg",
+    "image": "img/tips-bmwm-performance-022.jpg",
     "price": null,
     "inStock": true
   },
@@ -343,7 +343,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
     "tags": ["BMW", "Exhaust Tips", "Matte", "Quad"],
-    "image": "img/tips-bmw-mq.jpeg",
+    "image": "img/tips-bmw-mq.jpg",
     "price": null,
     "inStock": true
   },
@@ -355,7 +355,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
     "tags": ["BMW", "Exhaust Tips", "Matte", "Quad"],
-    "image": "img/tips-bmw-mq2.jpeg",
+    "image": "img/tips-bmw-mq2.jpg",
     "price": null,
     "inStock": true
   },
@@ -367,7 +367,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
     "tags": ["BMW", "Exhaust Tips", "Matte", "Quad"],
-    "image": "img/tips-bmw-mq3.jpeg",
+    "image": "img/tips-bmw-mq3.jpg",
     "price": null,
     "inStock": true
   },
@@ -379,7 +379,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
     "tags": ["BMW", "Exhaust Tips", "Matte", "Quad"],
-    "image": "img/tips-bmw-mq4.jpeg",
+    "image": "img/tips-bmw-mq4.jpg",
     "price": null,
     "inStock": true
   },
@@ -391,7 +391,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Black"],
-    "image": "img/Tips-dual-akrapovic-black-new.jpeg",
+    "image": "img/tips-ak-96.jpg",
     "price": null,
     "inStock": true
   },
@@ -403,7 +403,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Carbon Fiber"],
-    "image": "img/Tips-Dual-Akrapovic-Carbon-fiber.jpg",
+    "image": "img/tips-ak-94.jpg",
     "price": null,
     "inStock": true
   },
@@ -415,7 +415,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Black"],
-    "image": "img/tips-akrapovic-66.jpeg",
+    "image": "img/tips-akrapovic-66.jpg",
     "price": null,
     "inStock": true
   },
@@ -427,7 +427,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Black"],
-    "image": "img/Tips-Dual-Black-Akrapovic-k.jpeg",
+    "image": "img/tips-ak-93.jpg",
     "price": null,
     "inStock": true
   },
@@ -439,7 +439,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Black"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Black"],
-    "image": "img/tips-amg-08.jpeg",
+    "image": "img/tips-amg-08.jpg",
     "price": null,
     "inStock": true
   },
@@ -451,7 +451,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Silver"],
-    "image": "img/tips-akrapovic-dual-022.jpeg",
+    "image": "img/tips-akrapovic-dual-022.jpg",
     "price": null,
     "inStock": true
   },
@@ -463,7 +463,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Silver"],
-    "image": "img/tips-amg-005.jpeg",
+    "image": "img/tips-amg-005.jpg",
     "price": null,
     "inStock": true
   },
@@ -487,7 +487,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Exhaust Tips", "Dual", "Stainless Steel", "Matte"],
-    "image": "img/tips-matte-dual.jpeg",
+    "image": "img/tips-matte-dual.jpg",
     "price": null,
     "inStock": true
   },
@@ -571,7 +571,7 @@
     "category": "Cat-back Exhausts",
     "categoryPath": ["Volkswagen", "Golf", "Golf Mk7"],
     "tags": ["Volkswagen", "Golf", "Mk7", "Golf R", "Exhaust"],
-    "image": "img/exhaust-mk7-r.jpeg",
+    "image": "img/exhaust-mk7-r.jpg",
     "price": null,
     "inStock": true
   },
@@ -619,7 +619,7 @@
     "category": "Cat-back Exhausts",
     "categoryPath": ["Skoda", "Octavia"],
     "tags": ["Skoda", "Octavia", "Exhaust"],
-    "image": "img/exhaust-skoda-octavia.jpeg",
+    "image": "img/exhaust-skoda-octavia.jpg",
     "price": null,
     "inStock": true
   },
@@ -631,7 +631,7 @@
     "category": "Cat-back Exhausts",
     "categoryPath": ["Skoda", "VRS"],
     "tags": ["Skoda", "VRS", "Exhaust"],
-    "image": "img/exhaust-skoda-vrs.jpeg",
+    "image": "img/exhaust-skoda-vrs.jpg",
     "price": null,
     "inStock": true
   },
@@ -715,7 +715,7 @@
     "category": "Air Intakes",
     "categoryPath": ["Upgrades"],
     "tags": ["Air Intake", "Upgrades", "Performance"],
-    "image": "img/air-intake.jpeg",
+    "image": "img/air-intake.jpg",
     "price": null,
     "inStock": true
   },
@@ -739,7 +739,7 @@
     "category": "Air Intakes",
     "categoryPath": ["BMW", "3-Series"],
     "tags": ["BMW", "N55", "F30", "F20", "M2", "Charge Pipe"],
-    "image": "img/chargepipe-n55-01.jpeg",
+    "image": "img/chargepipe-n55-01.jpg",
     "price": null,
     "inStock": true
   },
@@ -751,7 +751,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe", "2.0T"],
     "tags": ["BMW", "B48", "Downpipe"],
-    "image": "img/downpipe-b48.jpeg",
+    "image": "img/downpipe-b48.jpg",
     "price": null,
     "inStock": true
   },
@@ -763,7 +763,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe"],
     "tags": ["BMW", "B58", "Downpipe"],
-    "image": "img/downpipe-b58.jpeg",
+    "image": "img/downpipe-b58.jpg",
     "price": null,
     "inStock": true
   },
@@ -787,7 +787,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe", "2.0T"],
     "tags": ["Volkswagen", "Audi", "MQB", "GES", "Downpipe"],
-    "image": "img/downpipe-mqb2.jpeg",
+    "image": "img/downpipe-mqb2.jpg",
     "price": null,
     "inStock": true
   },
@@ -799,7 +799,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe", "2.0T"],
     "tags": ["BMW", "N20", "Downpipe"],
-    "image": "img/downpipe-n20.jpeg",
+    "image": "img/downpipe-n20.jpg",
     "price": null,
     "inStock": true
   },
@@ -823,7 +823,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe"],
     "tags": ["BMW", "S55", "F80", "F82", "M3", "M4", "Downpipe"],
-    "image": "img/downpipe-s55-bmw-f80-m3-f82-f83-m4-f87.jpeg",
+    "image": "img/downpipe-s55-bmw-f80-m3-f82-f83-m4-f87.jpg",
     "price": null,
     "inStock": true
   },
@@ -835,7 +835,7 @@
     "category": "Downpipes",
     "categoryPath": ["Downpipe"],
     "tags": ["Skoda", "Downpipe"],
-    "image": "img/downpipe-skoda.jpeg",
+    "image": "img/downpipe-skoda.jpg",
     "price": null,
     "inStock": true
   },
