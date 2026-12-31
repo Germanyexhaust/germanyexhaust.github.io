@@ -14,7 +14,7 @@
   {
     "id": 2,
     "sku": "GE-TIPS-MB-002",
-    "title1": "Mercedes-Benz AMG Style Oval Dual Chrome Exhaust Tips (22)",
+    "title1": "Mercedes-Benz AMG Style Oval Dual Chrome Exhaust Tips",
     "title2": "AMG Style Oval Dual Chrome",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
@@ -110,7 +110,7 @@
   {
     "id": 10,
     "sku": "GE-TIPS-AK-002",
-    "title1": "Akrapovic Single Brushed Exhaust Tip (345)",
+    "title1": "Akrapovic Single Brushed Exhaust Tip",
     "title2": "Brushed Stainless Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
@@ -170,7 +170,7 @@
   {
     "id": 15,
     "sku": "GE-TIPS-AK-007",
-    "title1": "Akrapovic Single Glossy Carbon Fiber Tip (86)",
+    "title1": "Akrapovic Single Glossy Carbon Fiber Tip",
     "title2": "Universal Exhaust Tip",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
@@ -218,7 +218,7 @@
   {
     "id": 19,
     "sku": "GE-TIPS-AK-011",
-    "title1": "Akrapovic Single Matte Titanium Exhaust Tip (3)",
+    "title1": "Akrapovic Single Matte Titanium Exhaust Tip",
     "title2": "Matte Titanium Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
@@ -230,7 +230,7 @@
   {
     "id": 20,
     "sku": "GE-TIPS-AK-012",
-    "title1": "Akrapovic Single Matte Titanium Exhaust Tip (56)",
+    "title1": "Akrapovic Single Matte Titanium Exhaust Tip",
     "title2": "Matte Titanium Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
@@ -242,7 +242,7 @@
   {
     "id": 21,
     "sku": "GE-TIPS-AK-013",
-    "title1": "Akrapovic Single Matte Titanium Exhaust Tip (63)",
+    "title1": "Akrapovic Single Matte Titanium Exhaust Tip",
     "title2": "Matte Titanium Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
@@ -290,7 +290,7 @@
   {
     "id": 25,
     "sku": "GE-TIPS-BC-002",
-    "title1": "Black Chrome Slant-Cut Exhaust Tip (99)",
+    "title1": "Black Chrome Slant-Cut Exhaust Tip",
     "title2": "Slant-Cut Black Chrome",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "HKS", "Single", "Black"],
@@ -302,7 +302,7 @@
   {
     "id": 26,
     "sku": "GE-TIPS-BC-003",
-    "title1": "Black Chrome Slant-Cut Exhaust Tip (New)",
+    "title1": "Black Chrome Slant-Cut Exhaust Tip",
     "title2": "Slant-Cut Black Chrome",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "HKS", "Single", "Black"],
@@ -374,7 +374,7 @@
   {
     "id": 32,
     "sku": "GE-TIPS-BMW-006",
-    "title1": "BMW Matte Quad Exhaust Tips (4)",
+    "title1": "BMW Matte Quad Exhaust Tips",
     "title2": "Matte Black Quad Tips",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "M Performance", "Dual", "Carbon fiber"],
@@ -410,7 +410,7 @@
   {
     "id": 35,
     "sku": "GE-TIPS-AK-D03",
-    "title1": "Akrapovic Dual Black Exhaust Tips (66)",
+    "title1": "Akrapovic Dual Black Exhaust Tips",
     "title2": "Dual Outlet Black Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
@@ -422,7 +422,7 @@
   {
     "id": 36,
     "sku": "GE-TIPS-AK-D04",
-    "title1": "Akrapovic Dual Black Exhaust Tips (K)",
+    "title1": "Akrapovic Dual Black Exhaust Tips",
     "title2": "Dual Outlet Black Finish",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
@@ -1010,7 +1010,7 @@
   {
     "id": 85,
     "sku": "GE-ACC-BMW-F30GTSB",
-    "title1": "BMW F30 GTS Tail Lights (Black)",
+    "title1": "BMW F30 GTS Tail Lights Smoke",
     "title2": "Smoked OLED Style Tail Lights",
     "category": "Body Kits & Accessories",
     "categoryPath": ["BMW", "3-Series"],
