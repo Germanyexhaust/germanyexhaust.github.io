@@ -136,7 +136,7 @@ function renderProducts() {
         <article class="product-card">
           <div class="product-media">
             <img
-              src="${imgUrl || "img/placeholder.svg"}"
+              src="${imgUrl}"
               alt="${p.title1 || "Product"}"
               loading="lazy"
               onerror="this.onerror=null;this.src='img/placeholder.svg';"
@@ -183,9 +183,8 @@ function openModal(product) {
   const callBtn = backdrop.querySelector("[data-modal-call]");
 
   const priceInfo = formatPrice(product.price);
-  const imgUrl = resolveImageUrl(product.image, globalConfig.imageBaseUrl || "/img/");
 
-  img.src = imgUrl || "img/placeholder.svg";
+  img.src = resolveImageUrl(product.image, globalConfig.imageBaseUrl || "/img/");
   img.alt = product.title1 || "Product";
   cat.textContent = Array.isArray(product.categoryPath)
     ? product.categoryPath.join(" › ")
