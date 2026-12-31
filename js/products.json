@@ -643,7 +643,7 @@
     "category": "Cat-back Exhausts",
     "categoryPath": ["KIA", "Xceed"],
     "tags": ["KIA", "Xceed", "1.6T", "Exhaust"],
-    "image": "img/Kia-xcced-1600.jpeg",
+    "image": "img/downpipe-kia-xcced.jpg",
     "price": null,
     "inStock": true
   },
@@ -679,7 +679,7 @@
     "category": "Motorcycles",
     "categoryPath": ["motorcycle"],
     "tags": ["Motorcycle", "Kawasaki", "Z1000"],
-    "image": "img/Motorcycle-Kawasaki-Z1000.jpg",
+    "image": "img/m-kawasaki-z1000.jpg",
     "price": null,
     "inStock": true
   },
@@ -703,7 +703,7 @@
     "category": "Cat-back Exhausts",
     "categoryPath": ["Opel"],
     "tags": ["Opel", "Corsa", "1.2T", "Exhaust"],
-    "image": "img/Opel-Corsa-1.2t.jpg",
+    "image": "img/downpipe-opel-corsa1200.jpg",
     "price": null,
     "inStock": true
   },
