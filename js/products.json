@@ -7,10 +7,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "images": [
-      "img/tips-amg1.jpg",
-      "img/tips-amg-2.jpg"
-    ],
+    "images": "img/tips-amg1.jpg",
     "price": null,
     "inStock": true
   },
@@ -22,7 +19,7 @@
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "AMG", "Dual", "Silver"],
     "tags": ["Mercedes-Benz", "AMG", "Exhaust Tips", "Dual", "Chrome"],
-    "image": "img/tips-amg-5.jpg",
+    "image": "img/tips-amg-2.jpg",
     "price": null,
     "inStock": true
   },
