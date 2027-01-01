@@ -845,7 +845,7 @@
     "title1": "Toyota Supra Downpipe",
     "title2": "High-Flow Stainless Downpipe",
     "category": "Downpipes",
-    "categoryPath": ["Downpipe"],
+    "categoryPath": ["Downpipe", "Toyota", "Supra"],
     "tags": ["Toyota", "Supra", "Downpipe"],
     "image": "img/downpipe-toyota-supra.jpg",
     "price": null,
