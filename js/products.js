@@ -35,6 +35,22 @@ function getChildren(node) {
   return [];
 }
 
+function getProductPaths(item) {
+  if (Array.isArray(item.categoryPaths) && item.categoryPaths.length > 0) {
+    return item.categoryPaths;
+  }
+  if (Array.isArray(item.categoryPath) && item.categoryPath.length > 0) {
+    return [item.categoryPath];
+  }
+  return item.category ? [[item.category]] : [];
+}
+
+function getProductLabel(item) {
+  const paths = getProductPaths(item);
+  if (!paths.length) return item.category || "";
+  return paths[0].join(" › ");
+}
+
 function renderFilterLevels() {
   const container = document.querySelector("[data-filter-levels]");
   const pathEl = document.querySelector("[data-active-path]");
@@ -90,17 +106,20 @@ function renderFilterLevels() {
 function getFilteredProducts() {
   const q = searchQuery.trim().toLowerCase();
   return allProducts.filter((item) => {
-    const itemPath = Array.isArray(item.categoryPath)
-      ? item.categoryPath
-      : [item.category].filter(Boolean);
+    const paths = getProductPaths(item);
 
-    const matchesPath = selectedPath.every(
-      (seg, idx) => String(itemPath[idx] || "").toLowerCase() === seg.toLowerCase()
-    );
+    const matchesPath =
+      selectedPath.length === 0 ||
+      paths.some((itemPath) =>
+        selectedPath.every(
+          (seg, idx) => String(itemPath[idx] || "").toLowerCase() === seg.toLowerCase()
+        )
+      );
 
+    const flatPaths = paths.flat();
     const matchesSearch =
       !q ||
-      [item.sku, item.title1, item.title2, item.category, ...itemPath]
+      [item.sku, item.title1, item.title2, item.category, ...flatPaths]
         .filter(Boolean)
         .some((val) => String(val).toLowerCase().includes(q));
 
@@ -127,9 +146,7 @@ function renderProducts() {
   grid.innerHTML = items
     .map((p, idx) => {
       const imgUrl = resolveImageUrl(p.image, baseUrl);
-      const label = Array.isArray(p.categoryPath)
-        ? p.categoryPath.join(" › ")
-        : p.category || "";
+      const label = getProductLabel(p);
       const priceInfo = formatPrice(p.price);
 
       return `
@@ -186,9 +203,7 @@ function openModal(product) {
 
   img.src = resolveImageUrl(product.image, globalConfig.imageBaseUrl || "/img/");
   img.alt = product.title1 || "Product";
-  cat.textContent = Array.isArray(product.categoryPath)
-    ? product.categoryPath.join(" › ")
-    : product.category || "";
+  cat.textContent = getProductLabel(product);
   sku.textContent = `SKU: ${product.sku || "N/A"}`;
   title1.textContent = product.title1 || "";
   title2.textContent = product.title2 || "";
