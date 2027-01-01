@@ -855,7 +855,7 @@
     "id": 72,
     "sku": "GE-EXH-AUDI-Q3",
     "title1": "Audi Q3 1.4T Exhaust System",
-    "title2": "1400cc Turbo Performance Exhaust",
+    "title2": "Valved Dual-Exit Exhaust with Carbon Tips",
     "category": "Cat-back Exhausts",
     "categoryPath": ["Exhaust"],
     "tags": ["Audi", "Q3", "1.4T", "Exhaust"],
@@ -1118,11 +1118,11 @@
   {
     "id": 94,
     "sku": "GE-ACC-MB-SPL",
-    "title1": "Mercedes-Benz Trunk Spoiler",
+    "title1": "Mercedes-Benz Spoiler Carbon fiber",
     "title2": "Sport Rear Lip Spoiler",
     "category": "Body Kits & Accessories",
     "categoryPath": ["Mercedes"],
-    "tags": ["Mercedes-Benz", "Spoiler", "Accessories"],
+    "tags": ["Mercedes-Benz", "Spoiler", "W205", "C63", "Carbon Fiber"],
     "image": "img/accessories-mercedes-spoiler.jpg",
     "price": null,
     "inStock": true
