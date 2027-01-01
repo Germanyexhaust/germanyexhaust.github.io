@@ -230,12 +230,12 @@
   {
     "id": 20,
     "sku": "GE-TIPS-AK-012",
-    "title1": "Akrapovic Single Matte Titanium Exhaust Tip",
-    "title2": "Matte Titanium Finish",
+    "title1": "HKS Single Black Chrome Exhaust Tip",
+    "title2": "Black Chrome",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
-    "tags": ["Akrapovic", "Exhaust Tips", "Single", "Matte Titanium"],
-    "image": "img/tips-ak-87.jpg",
+    "tags": ["HKS", "Exhaust Tips", "Single", "Black"],
+    "image": "img/tip-hks-balck-01.jpg",
     "price": null,
     "inStock": true
   },
