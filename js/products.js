@@ -12,6 +12,9 @@ let selectedPath = [];
 let searchQuery = "";
 let globalConfig = {};
 
+let activePickerLevel = null;
+let pendingPickerValue = "all";
+
 function formatPrice(price) {
   if (price === null || price === undefined || price === "" || Number(price) === 0) {
     return { label: "Ask for Price", isQuoted: true };
@@ -51,6 +54,100 @@ function getProductLabel(item) {
   return paths[0].join(" › ");
 }
 
+function ensurePickerModal() {
+  let overlay = document.querySelector("[data-picker-overlay]");
+  if (overlay) return overlay;
+
+  overlay = document.createElement("div");
+  overlay.className = "picker-overlay";
+  overlay.setAttribute("data-picker-overlay", "");
+  overlay.setAttribute("aria-hidden", "true");
+  overlay.innerHTML = `
+    <div class="picker-sheet" role="dialog" aria-modal="true">
+      <div class="picker-handle"></div>
+      <div class="picker-header">
+        <button type="button" class="picker-btn picker-cancel" data-picker-cancel>Cancel</button>
+        <span class="picker-title" data-picker-title>SELECT OPTION</span>
+        <button type="button" class="picker-btn picker-done" data-picker-done>Done</button>
+      </div>
+      <div class="picker-list" data-picker-list></div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay || e.target.closest("[data-picker-cancel]")) {
+      closePicker();
+      return;
+    }
+
+    const optBtn = e.target.closest("[data-picker-option]");
+    if (optBtn) {
+      pendingPickerValue = optBtn.dataset.pickerOption;
+      overlay.querySelectorAll("[data-picker-option]").forEach((el) => {
+        el.classList.toggle("is-selected", el.dataset.pickerOption === pendingPickerValue);
+      });
+      return;
+    }
+
+    if (e.target.closest("[data-picker-done]")) {
+      if (activePickerLevel !== null) {
+        if (pendingPickerValue === "all") {
+          selectedPath = selectedPath.slice(0, activePickerLevel);
+        } else {
+          selectedPath = [...selectedPath.slice(0, activePickerLevel), pendingPickerValue];
+        }
+        renderFilterLevels();
+        renderProducts();
+      }
+      closePicker();
+    }
+  });
+
+  return overlay;
+}
+
+function openPicker(level, label, options, currentSelection) {
+  const overlay = ensurePickerModal();
+  const titleEl = overlay.querySelector("[data-picker-title]");
+  const listEl = overlay.querySelector("[data-picker-list]");
+
+  activePickerLevel = level;
+  pendingPickerValue = currentSelection || "all";
+  titleEl.textContent = `SELECT ${label.toUpperCase()}`;
+
+  const allOptions = ["all", ...options];
+  listEl.innerHTML = allOptions
+    .map((opt) => {
+      const display = opt === "all" ? "All" : opt;
+      const isSelected = pendingPickerValue === opt;
+      return `
+        <button
+          type="button"
+          class="picker-option ${isSelected ? "is-selected" : ""}"
+          data-picker-option="${opt}"
+        >
+          <span class="picker-check" aria-hidden="true">✓</span>
+          <span class="picker-option-text">${display}</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  overlay.classList.add("is-open");
+  overlay.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+function closePicker() {
+  const overlay = document.querySelector("[data-picker-overlay]");
+  if (!overlay) return;
+  overlay.classList.remove("is-open");
+  overlay.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+  activePickerLevel = null;
+}
+
 function renderFilterLevels() {
   const container = document.querySelector("[data-filter-levels]");
   const pathEl = document.querySelector("[data-active-path]");
@@ -66,28 +163,21 @@ function renderFilterLevels() {
     if (!options.length) break;
 
     const currentSelection = selectedPath[level] || "all";
+    const displayValue = currentSelection === "all" ? "All" : currentSelection;
     const label = levelLabels[level] || `Filter ${level + 1}`;
 
     html += `
-      <div class="filter-row" data-level="${level}">
+      <div class="filter-dropdown-row">
         <span class="filter-row-label">${label}:</span>
         <button
           type="button"
-          class="chip ${currentSelection === "all" ? "is-active" : ""}"
-          data-level="${level}"
-          data-value="all"
-        >All</button>
-        ${options
-          .map(
-            (opt) => `
-          <button
-            type="button"
-            class="chip ${currentSelection === opt ? "is-active" : ""}"
-            data-level="${level}"
-            data-value="${opt}"
-          >${opt}</button>`
-          )
-          .join("")}
+          class="filter-trigger ${currentSelection !== "all" ? "has-value" : ""}"
+          data-open-picker="${level}"
+          data-picker-label="${label}"
+        >
+          <span>${displayValue}</span>
+          <span class="filter-caret" aria-hidden="true">▾</span>
+        </button>
       </div>
     `;
   }
@@ -265,18 +355,16 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   if (levelsContainer) {
     levelsContainer.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-level][data-value]");
+      const btn = e.target.closest("[data-open-picker]");
       if (!btn) return;
-      const level = Number(btn.dataset.level);
-      const val = btn.dataset.value;
+      const level = Number(btn.dataset.openPicker);
+      const label = btn.dataset.pickerLabel || "Option";
+      const parentPath = selectedPath.slice(0, level);
+      const node = level === 0 ? categoryTree : getNodeAtPath(categoryTree, parentPath);
+      const options = getChildren(node);
+      const currentSelection = selectedPath[level] || "all";
 
-      if (val === "all") {
-        selectedPath = selectedPath.slice(0, level);
-      } else {
-        selectedPath = [...selectedPath.slice(0, level), val];
-      }
-      renderFilterLevels();
-      renderProducts();
+      openPicker(level, label, options, currentSelection);
     });
   }
 
@@ -316,7 +404,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape") {
+      closePicker();
+      closeModal();
+    }
   });
 
   try {
