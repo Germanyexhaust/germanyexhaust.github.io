@@ -194,12 +194,12 @@
   {
     "id": 17,
     "sku": "GE-TIPS-AK-009",
-    "title1": "Akrapovic Single Glossy Carbon Fiber Tip",
-    "title2": "Gloss Carbon Fiber Universal",
+    "title1": "Audi RS Style Single Oval Exhaust Tip",
+    "title2": "Silver / Gloss Black - A3 A4 A5 A6 A7",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Single"],
-    "tags": ["Akrapovic", "Exhaust Tips", "Single", "Glossy Carbon Fiber"],
-    "image": "img/tips-akrapovic-181.jpg",
+    "tags": ["Audi", "Exhaust Tips", "Single", "Glossy Carbon Fiber"],
+    "image": "img/tip-audi-rs.jpg",
     "price": null,
     "inStock": true
   },
