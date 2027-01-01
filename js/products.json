@@ -713,7 +713,11 @@
     "title1": "Performance Air Intake Kit",
     "title2": "Cold Air Intake System",
     "category": "Air Intakes",
-    "categoryPath": ["Upgrades"],
+    "categoryPaths": [
+      ["Upgrades"],
+      ["Volkswagen", "Jetta", "Mk7"],
+      ["SEAT", "SEAT Leon"]
+    ],
     "tags": ["Air Intake", "Upgrades", "Performance"],
     "image": "img/air-intake.jpg",
     "price": null,
