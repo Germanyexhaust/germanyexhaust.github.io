@@ -302,12 +302,12 @@
   {
     "id": 26,
     "sku": "GE-TIPS-BC-003",
-    "title1": "Black Chrome Slant-Cut Exhaust Tip",
-    "title2": "Slant-Cut Black Chrome",
+    "title1": "Alfa Romeo Giulietta Exhaust Upgrade",
+    "title2": "Handcrafted flow. Pure Italian sound.",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "HKS", "Single", "Black"],
     "tags": ["Exhaust Tips", "Black Chrome", "Slant-Cut"],
-    "image": "img/tips-black-ak.jpg",
+    "image": "img/exhaust-alfa-romeo-01.jpg",
     "price": null,
     "inStock": true
   },
@@ -446,12 +446,12 @@
   {
     "id": 38,
     "sku": "GE-TIPS-AK-D05",
-    "title1": "Akrapovic Dual Silver Exhaust Tips",
-    "title2": "Dual Outlet Silver Pairs",
+    "title1": "SEAT Leon FR (5F) Quad-Exit Exhaust | ///GES Performance",
+    "title2": "Unrestricted flow, aggressive turbo tone, and precision diffuser fitment.",
     "category": "Exhaust Tips",
     "categoryPath": ["Exhaust Tips", "Akrapovic", "Dual"],
     "tags": ["Akrapovic", "Exhaust Tips", "Dual", "Silver"],
-    "image": "img/tips-akrapovic-dual-022.jpg",
+    "image": "img/exhaust-leonfr-12.jpg",
     "price": null,
     "inStock": true
   },
